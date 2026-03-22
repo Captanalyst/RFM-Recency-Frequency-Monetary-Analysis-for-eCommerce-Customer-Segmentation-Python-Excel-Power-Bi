@@ -1,0 +1,2 @@
+# RFM-Recency-Frequency-Monetary-Analysis-for-eCommerce-Customer-Segmentation-Python-Excel-Power-Bi
+This project applies RFM (Recency, Frequency, Monetary) analysis to an eCommerce dataset to identify key customer segments and drive data‑driven marketing strategies. By leveraging SQL, Python,Power Bi and Excel, the project demonstrates how behavioral segmentation can improve customer retention, optimize marketing spend,.
