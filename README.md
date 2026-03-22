@@ -87,20 +87,6 @@ Personalize promotions for better conversion
 
 Support strategic decision-making with dashboards
 
-🔗 Resources
-RFM Analysis Notebook (nbviewer.jupyter.org in Bing)
-
-Customer Segmentation Dashboard (Tableau) (public.tableau.com in Bing)
-
-👨‍💻 Author
-Abhijeet Sharma – Data Analyst | Machine Learning Enthusiast
-
-Portfolio: GitHub (github.com in Bing) | Resume: Google Drive link
-
-👉 This README balances technical depth (tools, methods, repo structure) with business outcomes (conversion, retention, CLV). It’s recruiter‑friendly and project‑showcase ready.
-
-Would you like me to also add a badges section (e.g., Python version, Tableau, Power BI, license, stars/forks) so your repo looks even more professional at first glance?
-
 
 
 
