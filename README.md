@@ -5,7 +5,7 @@ This repository demonstrates Customer Segmentation using RFM (Recency, Frequency
 
 eCommerce dataset → Focused on conversion, retention, and CLV improvements
 
-Automobile Bike Company dataset → Segmentation into 11 customer groups with Tableau dashboards
+Automobile Bike Company dataset → Segmentation into 11 customer groups with Power Bi dashboards
 
 The goal is to showcase how data analytics and behavioral segmentation can drive business impact, improve customer retention, and optimize marketing ROI.
 
@@ -15,8 +15,6 @@ Python → Data Quality Assessment, Cleaning, Exploratory Data Analysis (EDA)
 SQL → Data preprocessing and feature engineering
 
 Excel → Quick analysis and stakeholder-friendly dashboards
-
-Tableau → Interactive Sales Dashboard for Customer Segmentation
 
 Power BI (optional extension) → Visual storytelling and reporting
 
@@ -49,7 +47,7 @@ Copy
 ├── data/                # Sample datasets (anonymized)
 ├── notebooks/           # Jupyter notebooks for RFM & EDA
 ├── scripts/             # Python scripts for preprocessing & segmentation
-├── dashboards/          # Tableau & Excel dashboards
+├── dashboards/          # Power & Excel dashboards
 ├── reports/             # Business impact reports & visualizations
 └── README.md            # Project overview & documentation
 🚀 How to Use
